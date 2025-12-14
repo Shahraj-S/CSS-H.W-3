@@ -1,0 +1,96 @@
+/*Common Codes*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*Common Codes*/
+ul,ol{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.container{
+    max-width: 1196px;
+    margin: auto;
+}
+body{
+    font-family: "Epilogue", sans-serif;
+    color: #2d2d2d;
+}
+/*header Part start here*/
+header .row{
+    justify-content: space-between;
+}
+header{
+    padding: 24px 0;
+    border-bottom: .5px solid rgb(229, 229, 229);
+}
+header ul{
+    gap: 24px;
+}
+.menu{
+    font-size: 17px;
+}
+p{
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 27px;
+}
+/*header Part ends here*/
+
+                                       /*Mian Parts Starts Here*/
+                                  /*------Banner Parts Starts Here------*/
+#hero-section{
+    padding: 58px 0;
+}
+#hero-section.herosection-details{
+    width: 60%;
+}
+#hero-section.herosection-image{
+    width: 40%;
+}
+#hero-section h4{
+    font-size: 20px;
+    font-weight:600;
+}
+#hero-section h1{
+    font-size: 68px;
+    font-weight: 600;
+    margin: 24px 0;
+}
+#hero-section .row{
+   align-items: center;
+   gap: 190px;
+}
+.button{
+    padding: 24px 64px;
+    display: inline-block;
+    border: 1px solid #2d2d2d;
+    color: #2d2d2d;
+    margin-top: 48px;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.button:hover{
+    background-color: #2d2d2d;
+    color: white;
+}                           
+                                  /*------Banner Parts Ends Here------*/
+                                 /*------Promotion Parts Starts Here------*/
+#promotion{
+    padding: 46.31px 0;
+}
+#promotion ul{
+    gap: 181px;
+    align-items: center;
+}                              
+                                 /*------Promotion Parts Ends Here------*/
+                                      /*Mian Parts Starts Here*/
